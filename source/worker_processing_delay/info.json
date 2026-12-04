@@ -10,6 +10,6 @@
     "priorities": {
         "on_worker_process": 1
     },
-    "tags": ["worker", "delay", "processing"],
+    "tags": ["worker,delay,processing"],
     "version": "1.0.0"
 }
